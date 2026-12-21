@@ -113,7 +113,7 @@ export const leaderboardEntries: readonly Entry[] = [
     harness: 'Codex',
     source: 'projection',
     counts: { medium: [7, 4, 7, 8, 38], large: [9, 6, 8, 6, 35], xlarge: [43, 6, 15],
-      k8: [33, 8, 23, 44], k12: [13, 2, 15, 29, 49] },
+      k8: [33, 8, 23, 44], k12: [38, 2, 26, 42] },
   },
   {
     id: 'react-deepseek-pro',
