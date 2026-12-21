@@ -92,9 +92,9 @@ export const leaderboardEntries: readonly Entry[] = [
     model: 'DeepSeek V4.1 Flash',
     provider: 'deepseek',
     harness: 'Codex',
-    source: 'subset',
-    counts: { medium: [9, 5, 1, 11, 38], large: [18, 1, 2, 8, 35], xlarge: [13, 2, 3, 12, 34],
-      k8: [18, 5, 2, 35, 48], k12: [20, 2, 5, 32, 49] },
+    source: 'full-run',
+    counts: { medium: [35, 5, 1, 23], large: [45, 1, 2, 16], xlarge: [38, 2, 3, 21],
+      k8: [46, 5, 2, 55], k12: [46, 2, 6, 54] },
   },
   {
     id: 'antigravity-gemini-neon',
