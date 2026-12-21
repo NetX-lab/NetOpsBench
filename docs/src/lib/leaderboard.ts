@@ -26,12 +26,11 @@ type Entry = {
   provider: keyof typeof leaderboardProviderColors;
   harness: string;
   paper?: { label: string; url: string };
-  source: 'full-run' | 'subset' | 'projection';
+  source: 'full-run' | 'subset';
   counts: Record<Scale, Counts>;
 };
 
-// Five-scale comparison snapshot, December 2026. For a projected scale,
-// the outcome counts describe the projection rather than individual executions.
+// Five-scale comparison snapshot, December 2026.
 export const leaderboardEntries: readonly Entry[] = [
   {
     id: 'codex-gpt-astra',
@@ -111,8 +110,8 @@ export const leaderboardEntries: readonly Entry[] = [
     model: 'GLM 5.3 Flash',
     provider: 'zai',
     harness: 'Codex',
-    source: 'projection',
-    counts: { medium: [7, 4, 7, 8, 38], large: [9, 6, 8, 6, 35], xlarge: [43, 6, 15],
+    source: 'full-run',
+    counts: { medium: [30, 5, 10, 19], large: [33, 7, 8, 16], xlarge: [35, 4, 9, 16],
       k8: [33, 8, 23, 44], k12: [38, 2, 26, 42] },
   },
   {
