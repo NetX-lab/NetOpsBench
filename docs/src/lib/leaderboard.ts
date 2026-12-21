@@ -75,10 +75,9 @@ export const leaderboardEntries: readonly Entry[] = [
     model: 'GPT-6.1-terra',
     provider: 'openai',
     harness: 'Codex',
-    source: 'subset',
-    // The 21 additional Fat-tree runs replace 10 previously assumed wins at k=8 and 11 at k=12.
-    counts: { medium: [12, 4, 10, 0, 38], large: [9, 3, 17, 0, 35], xlarge: [11, 4, 9, 6, 34],
-      k8: [30, 3, 37, 0, 38], k12: [31, 0, 36, 3, 38] },
+    source: 'full-run',
+    counts: { medium: [44, 4, 16], large: [37, 3, 24], xlarge: [42, 4, 16, 2],
+      k8: [62, 3, 43], k12: [65, 0, 41, 2] },
   },
   {
     id: 'claude-code-opus-5-5',
