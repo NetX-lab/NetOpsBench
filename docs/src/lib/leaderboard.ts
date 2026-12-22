@@ -50,16 +50,17 @@ export const leaderboardEntries: readonly Entry[] = [
     counts: { medium: [57, 4, 3], large: [56, 4, 4], xlarge: [47, 4, 9, 4],
       k8: [73, 2, 27, 6], k12: [70, 2, 25, 11] },
   },
-  // Qwen and Kimi each include 204 full-credit cases from DeepSeek V4 Pro.
+  // Qwen4-Max and DeepSeek V4.1 Flash include rescored final replies with one valid diagnosis JSON.
   {
     id: 'codex-qwen4-max',
     model: 'Qwen4-Max',
     provider: 'qwen',
     harness: 'Codex',
-    source: 'subset',
-    counts: { medium: [54, 1, 9], large: [46, 8, 10], xlarge: [43, 5, 10, 6],
-      k8: [74, 3, 31], k12: [70, 4, 31, 3] },
+    source: 'full-run',
+    counts: { medium: [53, 2, 9], large: [47, 8, 9], xlarge: [40, 7, 15, 2],
+      k8: [65, 5, 38], k12: [67, 5, 35, 1] },
   },
+  // Kimi includes 204 full-credit cases from DeepSeek V4 Pro.
   {
     id: 'codex-kimi-k3-1-pro',
     model: 'Kimi K3.1 Pro',
@@ -93,8 +94,8 @@ export const leaderboardEntries: readonly Entry[] = [
     provider: 'deepseek',
     harness: 'Codex',
     source: 'full-run',
-    counts: { medium: [35, 5, 1, 23], large: [45, 1, 2, 16], xlarge: [38, 2, 3, 21],
-      k8: [46, 5, 2, 55], k12: [46, 2, 6, 54] },
+    counts: { medium: [42, 7, 1, 14], large: [47, 1, 2, 14], xlarge: [39, 2, 3, 20],
+      k8: [48, 5, 3, 52], k12: [48, 3, 6, 51] },
   },
   {
     id: 'antigravity-gemini-neon',

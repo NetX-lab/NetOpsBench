@@ -6,7 +6,7 @@ type UsageByScale = Partial<Record<Scale, Usage>>;
 
 // One selected diagnosis per campaign case. Unavailable usage contributes to campaign cases only.
 const usageByRun: Record<string, UsageByScale> = {
-  'codex-qwen4-max': { medium: [26, 26, 5006202, 163735], large: [29, 26, 4577554, 140071], xlarge: [30, 22, 4611621, 136147], k8: [60, 51, 12638771, 424968], k12: [59, 48, 13208469, 500011] },
+  'codex-qwen4-max': { medium: [64, 64, 10862533, 364347], large: [64, 61, 10970058, 306885], xlarge: [64, 60, 13488908, 423016], k8: [108, 99, 27273051, 910093], k12: [108, 99, 27957506, 994930] },
   'codex-kimi-k3-1-pro': { medium: [26, 26, 3675848, 119447], large: [29, 28, 4560873, 130396], xlarge: [30, 24, 5136207, 119332], k8: [60, 57, 13434745, 365639], k12: [59, 54, 13785625, 343155] },
   'codex-gpt-terra': { medium: [26, 25, 5127140, 37612], large: [29, 28, 6188686, 41095], xlarge: [30, 24, 4371226, 36277], k8: [60, 59, 12402264, 94537], k12: [59, 56, 14487437, 99582] },
   'codex-gpt-astra': { medium: [7, 7, 1748937, 10197], large: [8, 8, 1714703, 11020], k8: [35, 33, 9672860, 67188], k12: [38, 35, 10815261, 73588], xlarge: [17, 15, 5148375, 30025] },
