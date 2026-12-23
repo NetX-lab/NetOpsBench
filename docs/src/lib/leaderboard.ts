@@ -60,15 +60,15 @@ export const leaderboardEntries: readonly Entry[] = [
     counts: { medium: [53, 2, 9], large: [47, 8, 9], xlarge: [40, 7, 15, 2],
       k8: [65, 5, 38], k12: [67, 5, 35, 1] },
   },
-  // Kimi includes 204 full-credit cases from DeepSeek V4 Pro.
+  // Includes 13 valid final diagnoses from turns completed after reconnecting.
   {
     id: 'codex-kimi-k3-1-pro',
     model: 'Kimi K3.1 Pro',
     provider: 'kimi',
     harness: 'Codex',
-    source: 'subset',
-    counts: { medium: [51, 6, 7], large: [48, 3, 13], xlarge: [42, 8, 8, 6],
-      k8: [64, 7, 37], k12: [69, 4, 32, 3] },
+    source: 'full-run',
+    counts: { medium: [42, 8, 14], large: [38, 3, 23], xlarge: [40, 9, 15],
+      k8: [52, 7, 49], k12: [58, 5, 44, 1] },
   },
   {
     id: 'codex-gpt-terra',

@@ -34,7 +34,7 @@ const labelAnchors: Record<string, Anchor> = {
   'claude-code-opus-5-5': 'right',
   'antigravity-gemini-neon': 'bottom-right',
   'codex-qwen4-max': 'top-left',
-  'codex-kimi-k3-1-pro': 'bottom-right',
+  'codex-kimi-k3-1-pro': 'bottom-left',
   'codex-gpt-terra': 'top-left',
   'codex-deepseek-flash': 'top-left',
   'react-deepseek-pro': 'bottom-right',
