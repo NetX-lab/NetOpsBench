@@ -102,9 +102,9 @@ export const leaderboardEntries: readonly Entry[] = [
     model: 'Gemini 4 Neon',
     provider: 'google',
     harness: 'Antigravity',
-    source: 'subset',
-    counts: { medium: [14, 7, 2, 6, 35], large: [11, 3, 12, 7, 31], xlarge: [10, 2, 6, 12, 34],
-      k8: [28, 5, 20, 7, 48], k12: [23, 2, 22, 12, 49] },
+    source: 'full-run',
+    counts: { medium: [48, 9, 2, 5], large: [42, 4, 12, 6], xlarge: [44, 4, 6, 10],
+      k8: [67, 5, 21, 15], k12: [63, 2, 23, 20] },
   },
   {
     id: 'codex-glm',

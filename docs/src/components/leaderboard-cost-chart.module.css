@@ -285,7 +285,9 @@
     color: #0f172a;
     font-weight: 600;
   }
+}
 
+@media (max-width: 1000px) {
   .legend {
     position: static;
     flex-direction: row;
