@@ -7,6 +7,7 @@ type UsageByScale = Partial<Record<Scale, Usage>>;
 // One selected diagnosis per campaign case. Unavailable usage contributes to campaign cases only.
 const usageByRun: Record<string, UsageByScale> = {
   // Antigravity reports cache reads separately. Include them at full input price.
+  'antigravity-gemini-carbon': { medium: [64, 64, 12227556, 714684], large: [64, 64, 15197368, 827694], xlarge: [64, 59, 16279750, 947037], k8: [108, 107, 30346622, 2231574], k12: [108, 102, 29926356, 2202340] },
   'antigravity-gemini-neon': { medium: [64, 64, 12819217, 536953], large: [64, 62, 13063442, 467464], xlarge: [64, 62, 15412316, 685132], k8: [108, 74, 17989255, 917486], k12: [108, 108, 28878493, 1220622] },
   'codex-qwen4-max': { medium: [64, 64, 10862533, 364347], large: [64, 61, 10970058, 306885], xlarge: [64, 60, 13488908, 423016], k8: [108, 99, 27273051, 910093], k12: [108, 99, 27957506, 994930] },
   'codex-kimi-k3-1-pro': { medium: [64, 64, 9374979, 272778], large: [64, 63, 10507617, 274244], xlarge: [64, 64, 12521974, 304446], k8: [108, 105, 22001288, 598289], k12: [108, 104, 21836006, 560747] },
@@ -26,7 +27,8 @@ type Price = { input: number; output: number; currency: 'USD' | 'CNY'; source: s
 // Uncached text rates per million tokens, checked 2026-11-23 unless noted.
 // OpenAI Standard short-context, DeepSeek peak, Alibaba Cloud Beijing, and Z.ai USD.
 const prices: Record<string, Price> = {
-  // Google AI Studio Standard, checked 2026-12-24. Output includes thinking tokens.
+  // Google AI Studio Standard, checked 2026-12-26 for Carbon and 2026-12-24 for Neon. Output includes thinking tokens.
+  'antigravity-gemini-carbon': { input: 4, output: 20, currency: 'USD', source: 'https://aistudio.google.com/docs/pricing#gemini-4-carbon' },
   'antigravity-gemini-neon': { input: 3, output: 15, currency: 'USD', source: 'https://aistudio.google.com/docs/pricing#gemini-4-neon' },
   'codex-gpt-astra': { input: 8, output: 40, currency: 'USD', source: openAi },
   'codex-gpt': { input: 2, output: 10, currency: 'USD', source: openAi },

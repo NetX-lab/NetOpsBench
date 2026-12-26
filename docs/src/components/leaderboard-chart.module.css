@@ -59,7 +59,7 @@
 }
 
 .rankingBody {
-  min-width: calc(52px + var(--bar-count) * 94px);
+  min-width: calc(52px + var(--bar-count) * 92px);
   padding: 28px 8px 91px 44px;
 }
 
@@ -148,7 +148,7 @@
   object-fit: contain;
 }
 
-@media (max-width: 990px) {
+@media (max-width: 1161px) {
   .scrollHint {
     display: block;
   }

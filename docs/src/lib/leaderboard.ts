@@ -42,6 +42,15 @@ export const leaderboardEntries: readonly Entry[] = [
       k8: [82, 0, 11, 15], k12: [76, 0, 20, 12] },
   },
   {
+    id: 'antigravity-gemini-carbon',
+    model: 'Gemini 4 Carbon',
+    provider: 'google',
+    harness: 'Antigravity',
+    source: 'full-run',
+    counts: { medium: [51, 11, 2], large: [47, 12, 5], xlarge: [46, 8, 5, 5],
+      k8: [76, 16, 15, 1], k12: [76, 12, 14, 6] },
+  },
+  {
     id: 'codex-gpt',
     model: 'GPT-6.1-sol',
     provider: 'openai',

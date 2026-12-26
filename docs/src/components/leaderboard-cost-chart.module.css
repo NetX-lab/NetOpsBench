@@ -114,7 +114,7 @@
 
 .frontierLabel {
   position: absolute;
-  transform: translate(-50%, -50%) rotate(-7deg);
+  transform: translate(-50%, 15px) rotate(-3deg);
   color: #0f766e;
   font-size: 0.74rem;
   font-weight: 700;

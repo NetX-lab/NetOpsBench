@@ -12,6 +12,7 @@ const modelColors: Record<string, string> = {
   'codex-gpt-astra': '#0f172a',
   'codex-gpt': '#0f766e',
   'claude-code-opus-5-5': '#c2410c',
+  'antigravity-gemini-carbon': '#4338ca',
   'antigravity-gemini-neon': '#7c3aed',
   'codex-kimi-k3-1-pro': '#9f1239',
   'codex-qwen4-max': '#ea580c',
@@ -29,7 +30,8 @@ const harnessLegendColor: Record<string, string> = {
 };
 
 const labelAnchors: Record<string, Anchor> = {
-  'codex-gpt-astra': 'top-left',
+  'codex-gpt-astra': 'top-right',
+  'antigravity-gemini-carbon': 'top-left',
   'codex-gpt': 'top-left',
   'claude-code-opus-5-5': 'right',
   'antigravity-gemini-neon': 'bottom-right',
@@ -145,7 +147,7 @@ const frontierLabelPos =
   frontier.length >= 2
     ? {
         x: (frontier[frontier.length - 2].x + frontier[frontier.length - 1].x) / 2,
-        y: (frontier[frontier.length - 2].y + frontier[frontier.length - 1].y) / 2 + 4.4,
+        y: (frontier[frontier.length - 2].y + frontier[frontier.length - 1].y) / 2,
       }
     : null;
 
